@@ -1,0 +1,21 @@
+ .InfoBox{
+      display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  height: 100vh; /* Full height */
+  text-align: center;
+  background-color: #f5f5f5; /* optional */
+}
+ 
+ .c ardContainer{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+ }
+ body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
